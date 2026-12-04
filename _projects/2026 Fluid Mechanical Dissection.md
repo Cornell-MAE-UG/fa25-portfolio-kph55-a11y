@@ -20,3 +20,5 @@ header-includes:
 - '\renewcommand{\subsection}{\@startsection{subsection}{2}{0pt}{1.5pt}{0.5pt}{\normalfont\large\bfseries}}'
 - '\makeatother'
 ---
+
+In a team of five, we took apart a cam phaser to analyze its associated fluids concepts.
