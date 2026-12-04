@@ -4,7 +4,7 @@ title: "Fluid Mechanical Dissection"
 math: true
 description: "MAE 3230 - Fluid Machines"
 technologies: [LaTeX]
-image: "/assets/images/Massage Gun.png"
+image: "/assets/images/fmd-cam-phaser.png"
 fontsize: 11pt
 geometry: margin=1in
 papersize: letter

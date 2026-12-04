@@ -4,7 +4,7 @@ title: "System Dynamics Massage Gun Dissection"
 math: true
 description: "MAE 3260 - System Dynamics"
 technologies: [LaTeX]
-image: "/assets/images/brslogo.png"
+image: "/assets/images/Massage Gun.png"
 fontsize: 11pt
 geometry: margin=1in
 papersize: letter
