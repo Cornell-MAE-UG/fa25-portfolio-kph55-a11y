@@ -22,3 +22,25 @@ header-includes:
 ---
 
 
+The full technical report is available below.
+
+<a href="{{ '/assets/MAE3260_FinalGroupWork_report.pdf' | relative_url }}" target="_blank" rel="noopener">
+  Open Full Report in New Tab
+</a>
+
+
+|
+
+
+<a href="{{ '/assets/MAE3260_FinalGroupWork_report.pdf' | relative_url }}" download>
+  Download PDF
+</a>
+
+
+<iframe
+  src="{{ '/assets/MAE3260_FinalGroupWork_report.pdf' | relative_url }}"
+  width="100%"
+  height="900px"
+  style="border: 1px solid #ddd; border-radius: 5px;">
+</iframe>
+
