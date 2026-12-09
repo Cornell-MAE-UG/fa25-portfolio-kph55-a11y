@@ -24,9 +24,13 @@ header-includes:
 
 The report is available below.
 
-<iframe
-    src="https://docs.google.com/document/d/e/2PACX-1vRGaSh6y7hR8omEOUEgkoDgJ2Ue-91KXuuuRZH9wHnoDZ9VrzvoaGomLCrJMnlsKD2SJW839VbZXXr8/pub?embedded=true"
-    width="100%"
-    height="1000px"
-    style="border:none;">
-</iframe>
+<div style="width:100%; height:1000px; overflow:hidden;">
+    <iframe
+        src="https://docs.google.com/document/d/e/2PACX-1vRGaSh6y7hR8omEOUEgkoDgJ2Ue-91KXuuuRZH9wHnoDZ9VrzvoaGomLCrJMnlsKD2SJW839VbZXXr8/pub?embedded=true"
+        style="width:133.333%;
+               height:1333px;
+               transform:scale(0.75);
+               transform-origin:top left;
+               border:none;">
+    </iframe>
+</div>
